@@ -72,3 +72,4 @@ mean = Aggregation(
     final_fill_value=np.nan,
 )
 ```
+
